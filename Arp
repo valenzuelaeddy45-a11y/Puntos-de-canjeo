@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Puntos Estudiantiles</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header, nav, section, footer { padding: 20px; }
+    nav { background: #004080; color: white; }
+    nav a { color: white; margin: 0 10px; text-decoration: none; }
+    .rewards-grid { display: flex; flex-wrap: wrap; gap: 20px; }
+    .reward-item { border: 1px solid #ccc; padding: 10px; width: 200px; }
+    .admin-panel { background: #f9f9f9; padding: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Programa de Puntos Estudiantiles</h1>
+    <p>Gana puntos por tu esfuerzo y redímelos por útiles escolares o experiencias.</p>
+  </header>
+  
+  <nav>
+    <a href="#como-funciona">Cómo funciona</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#canjear">Canjear puntos</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  
+  <section id="como-funciona">
+    <h2>Cómo funciona</h2>
+    <ul>
+      <li>Ganar puntos por: buen comportamiento, participación, excelencia académica, etc.</li>
+      <li>Por ejemplo: 10 puntos por buena conducta, 20 puntos por entrega a tiempo.</li>
+      <li>Redime tus puntos por productos o experiencias.</li>
+    </ul>
+  </section>
+  
+  <section id="catalogo">
+    <h2>Catálogo de recompensas</h2>
+    <div class="rewards-grid">
+      <div class="reward-item">
+        <img src="gorro.jpg" alt="Gorra escolar" style="width:100%">
+        <h3>Gorra escolar</h3>
+        <p>Cómoda y resistente.</p>
+        <p><strong>50 puntos</strong></p>
+        <button>Canjear</button>
+      </div>
+      <div class="reward-item">
+        <img src="calculadora.jpg" alt="Calculadora" style="width:100%">
+        <h3>Calculadora científica</h3>
+        <p>Ideal para clases de matemáticas y ciencias.</p>
+        <p><strong>150 puntos</strong></p>
+        <button>Canjear</button>
+      </div>
+      <!-- Repetir más artículos -->
+    </div>
+  </section>
+  
+  <section id="canjear">
+    <h2>Canjear puntos</h2>
+    <form>
+      <label for="producto">Selecciona una recompensa:</label>
+      <select id="producto" name="producto">
+        <option value="gorro">Gorra escolar – 50 puntos</option>
+        <option value="calculadora">Calculadora – 150 puntos</option>
+      </select>
+      <button type="submit">Confirmar Canje</button>
+    </form>
+  </section>
+  
+  <section id="faq">
+    <h2>Preguntas frecuentes</h2>
+    <p><strong>¿Expiran mis puntos?</strong> Sí, a fin de año escolar.</p>
+    <p><strong>¿Puedo canjear en línea?</strong> Sí, luego recoges en la tienda escolar.</p>
+    <!-- Más preguntas -->
+  </section>
+  
+  <!-- Sección opcional para el equipo docente/admin -->
+  <section class="admin-panel">
+    <h2>Panel del equipo</h2>
+    <p>Gestión de inventario y puntos aquí.</p>
+  </section>
+  
+  <footer>
+    <p>Contacto: profejemplo@escuela.edu</p>
+  </footer>
+</body>
+</html>
